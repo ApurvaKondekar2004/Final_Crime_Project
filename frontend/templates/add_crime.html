@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New Crime Record</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6f7;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .container {
+            background-color: white;
+            width: 500px;
+            margin: 50px auto;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="datetime-local"],
+        select {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="checkbox"] {
+            margin-top: 5px;
+        }
+        input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #007bff;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Add New Crime Record</h2>
+        <form method="POST">
+            <label>Case Number:</label>
+            <input type="text" name="case_number">
+
+            <label>Date:</label>
+            <input type="datetime-local" name="date" required>
+
+            <label>Block:</label>
+            <input type="text" name="block">
+
+            <label>IUCR:</label>
+            <input type="text" name="iucr">
+
+            <label>Primary Type:</label>
+            <input type="text" name="primary_type" required>
+
+            <label>Description:</label>
+            <input type="text" name="description">
+
+            <label>Location Description:</label>
+            <input type="text" name="location_description">
+
+            <label>Location Category:</label>
+            <select name="location_category">
+                <option>Residential</option>
+                <option>Public Space</option>
+                <option>Commercial</option>
+                <option>Educational</option>
+                <option>Transport</option>
+                <option>Government</option>
+                <option>Unknown</option>
+            </select>
+
+            <label>Arrest:</label>
+            <input type="checkbox" name="arrest">
+
+            <label>Domestic:</label>
+            <input type="checkbox" name="domestic">
+
+            <label>Beat:</label>
+            <input type="number" name="beat">
+
+            <label>District:</label>
+            <input type="number" name="district">
+
+            <label>FBI Code:</label>
+            <input type="text" name="fbi_code">
+
+            <label>Latitude:</label>
+            <input type="number" step="any" name="latitude" required>
+
+            <label>Longitude:</label>
+            <input type="number" step="any" name="longitude" required>
+
+            <input type="submit" value="Add Crime">
+        </form>
+        <a href="{{ url_for('dashboard') }}">← Back to Dashboard</a>
+    </div>
+</body>
+</html>

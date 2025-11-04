@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_68ce1c3529766984d622c40f500d2e0d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_68ce1c3529766984d622c40f500d2e0d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_68ce1c3529766984d622c40f500d2e0d = L.map(
+                "map_68ce1c3529766984d622c40f500d2e0d",
+                {
+                    center: [20.0, 78.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6969cbfd6c05d1cabeae2ffe4e6bb26e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6969cbfd6c05d1cabeae2ffe4e6bb26e.addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+            var circle_marker_db664541961838eefc95e1f6a04aa7e8 = L.circleMarker(
+                [41.8875634025, -87.62829142654118],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_0f7741a8f89c249a15e62b8b911f92ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c64335710616d3b0aa5e70b407e2b341 = $(`<div id="html_c64335710616d3b0aa5e70b407e2b341" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 170<br><b>Peak Hour:</b> 13<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 6</div>`)[0];
+                popup_0f7741a8f89c249a15e62b8b911f92ce.setContent(html_c64335710616d3b0aa5e70b407e2b341);
+            
+        
+
+        circle_marker_db664541961838eefc95e1f6a04aa7e8.bindPopup(popup_0f7741a8f89c249a15e62b8b911f92ce)
+        ;
+
+        
+    
+    
+            var circle_marker_6d6637abe07c930124954e5f34d4e4b7 = L.circleMarker(
+                [41.99149770350633, -87.6668222009367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_bd36b1a2aaa1529b9de1653fb3615642 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a6fd1b7989edbcbbab3747729bb4a22 = $(`<div id="html_7a6fd1b7989edbcbbab3747729bb4a22" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 79<br><b>Peak Hour:</b> 16<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 12</div>`)[0];
+                popup_bd36b1a2aaa1529b9de1653fb3615642.setContent(html_7a6fd1b7989edbcbbab3747729bb4a22);
+            
+        
+
+        circle_marker_6d6637abe07c930124954e5f34d4e4b7.bindPopup(popup_bd36b1a2aaa1529b9de1653fb3615642)
+        ;
+
+        
+    
+    
+            var circle_marker_74ad07d00ba98f15e75fbc2c85d73551 = L.circleMarker(
+                [41.755657406561646, -87.58624415324657],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_e997ea50dfd8e0fd96ce1c0c58889725 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dde5581acecbc5b609ed6cb8743735e4 = $(`<div id="html_dde5581acecbc5b609ed6cb8743735e4" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 73<br><b>Peak Hour:</b> 22<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 38</div>`)[0];
+                popup_e997ea50dfd8e0fd96ce1c0c58889725.setContent(html_dde5581acecbc5b609ed6cb8743735e4);
+            
+        
+
+        circle_marker_74ad07d00ba98f15e75fbc2c85d73551.bindPopup(popup_e997ea50dfd8e0fd96ce1c0c58889725)
+        ;
+
+        
+    
+    
+            var circle_marker_fe6eeae3532954e6fb3af359361fe4a2 = L.circleMarker(
+                [41.886320832681164, -87.71127208782607],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_cc0f7117dd38864d1904eff15288b74c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae18c56477af2478994cf8e138f66e76 = $(`<div id="html_ae18c56477af2478994cf8e138f66e76" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> NARCOTICS<br><b>Crimes:</b> 69<br><b>Peak Hour:</b> 12<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 52</div>`)[0];
+                popup_cc0f7117dd38864d1904eff15288b74c.setContent(html_ae18c56477af2478994cf8e138f66e76);
+            
+        
+
+        circle_marker_fe6eeae3532954e6fb3af359361fe4a2.bindPopup(popup_cc0f7117dd38864d1904eff15288b74c)
+        ;
+
+        
+    
+    
+            var circle_marker_ec39cb13eead74dc319c523570854199 = L.circleMarker(
+                [41.79654626159421, -87.62836852169565],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_12eaff31094d4fd323f064fb94c3b517 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9594826282b2cc99ebd2969fb1b274d1 = $(`<div id="html_9594826282b2cc99ebd2969fb1b274d1" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 69<br><b>Peak Hour:</b> 14<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 11</div>`)[0];
+                popup_12eaff31094d4fd323f064fb94c3b517.setContent(html_9594826282b2cc99ebd2969fb1b274d1);
+            
+        
+
+        circle_marker_ec39cb13eead74dc319c523570854199.bindPopup(popup_12eaff31094d4fd323f064fb94c3b517)
+        ;
+
+        
+    
+    
+            var circle_marker_89a8178d0ad1fbd80aba4ce65cca3589 = L.circleMarker(
+                [41.86679655083823, -87.70675842391177],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_236c1d01bf721cbfed71fad0d62efe7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cd9bf3d218bcc71d84f2ebfc3dab50b = $(`<div id="html_0cd9bf3d218bcc71d84f2ebfc3dab50b" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 68<br><b>Peak Hour:</b> 12<br><b>Peak Day:</b> 5<br><b>Peak Week:</b> 32</div>`)[0];
+                popup_236c1d01bf721cbfed71fad0d62efe7c.setContent(html_0cd9bf3d218bcc71d84f2ebfc3dab50b);
+            
+        
+
+        circle_marker_89a8178d0ad1fbd80aba4ce65cca3589.bindPopup(popup_236c1d01bf721cbfed71fad0d62efe7c)
+        ;
+
+        
+    
+    
+            var circle_marker_48c2adf60cf8918b02080052e703b142 = L.circleMarker(
+                [41.85769779749205, -87.72719719314287],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1c5a5a7e16d207ffae22cc2398c79b6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbd4fd6c9c2d3adccfa8bf2f9b0dfab0 = $(`<div id="html_dbd4fd6c9c2d3adccfa8bf2f9b0dfab0" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> NARCOTICS<br><b>Crimes:</b> 63<br><b>Peak Hour:</b> 18<br><b>Peak Day:</b> 6<br><b>Peak Week:</b> 30</div>`)[0];
+                popup_1c5a5a7e16d207ffae22cc2398c79b6d.setContent(html_dbd4fd6c9c2d3adccfa8bf2f9b0dfab0);
+            
+        
+
+        circle_marker_48c2adf60cf8918b02080052e703b142.bindPopup(popup_1c5a5a7e16d207ffae22cc2398c79b6d)
+        ;
+
+        
+    
+    
+            var circle_marker_a9eb9025c427e36eee185d10aae355fb = L.circleMarker(
+                [41.77492354018333, -87.69382713113333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_4d4801919e00633d460bd54b774bf854 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15ecb7f37a8fd7a38108a433173b2bd4 = $(`<div id="html_15ecb7f37a8fd7a38108a433173b2bd4" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 60<br><b>Peak Hour:</b> 9<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 36</div>`)[0];
+                popup_4d4801919e00633d460bd54b774bf854.setContent(html_15ecb7f37a8fd7a38108a433173b2bd4);
+            
+        
+
+        circle_marker_a9eb9025c427e36eee185d10aae355fb.bindPopup(popup_4d4801919e00633d460bd54b774bf854)
+        ;
+
+        
+    
+    
+            var circle_marker_bec122576c74a55166cbc15cbecc619f = L.circleMarker(
+                [41.746181465736846, -87.6120244568772],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_911024bf95202bf813ddfe0529ba77d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f06ef2ff48aa0abb4dc1753f65be3ed = $(`<div id="html_0f06ef2ff48aa0abb4dc1753f65be3ed" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 57<br><b>Peak Hour:</b> 0<br><b>Peak Day:</b> 5<br><b>Peak Week:</b> 40</div>`)[0];
+                popup_911024bf95202bf813ddfe0529ba77d1.setContent(html_0f06ef2ff48aa0abb4dc1753f65be3ed);
+            
+        
+
+        circle_marker_bec122576c74a55166cbc15cbecc619f.bindPopup(popup_911024bf95202bf813ddfe0529ba77d1)
+        ;
+
+        
+    
+    
+            var circle_marker_6053382315ba933873ed20c8b7a17c0d = L.circleMarker(
+                [41.79730921027778, -87.66586769853704],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_0c0a903dea092bc7c0bfd5f4f29ffb7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49e49513c45ed138049fad16fd86e1ee = $(`<div id="html_49e49513c45ed138049fad16fd86e1ee" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 54<br><b>Peak Hour:</b> 0<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 12</div>`)[0];
+                popup_0c0a903dea092bc7c0bfd5f4f29ffb7d.setContent(html_49e49513c45ed138049fad16fd86e1ee);
+            
+        
+
+        circle_marker_6053382315ba933873ed20c8b7a17c0d.bindPopup(popup_0c0a903dea092bc7c0bfd5f4f29ffb7d)
+        ;
+
+        
+    
+    
+            var circle_marker_0d132312482de1ef2d56ac2c3c03a019 = L.circleMarker(
+                [41.763244045, -87.56786930261538],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_b7640470e48a5ac00e0bd02fbde6d4d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8c246d39352b5f5d7f25a7ecd7458f0 = $(`<div id="html_f8c246d39352b5f5d7f25a7ecd7458f0" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 52<br><b>Peak Hour:</b> 12<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 29</div>`)[0];
+                popup_b7640470e48a5ac00e0bd02fbde6d4d1.setContent(html_f8c246d39352b5f5d7f25a7ecd7458f0);
+            
+        
+
+        circle_marker_0d132312482de1ef2d56ac2c3c03a019.bindPopup(popup_b7640470e48a5ac00e0bd02fbde6d4d1)
+        ;
+
+        
+    
+    
+            var circle_marker_5695375678a28ad7dbd0718f08b3e117 = L.circleMarker(
+                [41.743331717490186, -87.65499804352943],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_88b43f1d995d1bf32b0049e4208905ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd754e1f45259b79d42623a94cae0b2f = $(`<div id="html_fd754e1f45259b79d42623a94cae0b2f" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> CRIMINAL DAMAGE<br><b>Crimes:</b> 51<br><b>Peak Hour:</b> 18<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 46</div>`)[0];
+                popup_88b43f1d995d1bf32b0049e4208905ed.setContent(html_fd754e1f45259b79d42623a94cae0b2f);
+            
+        
+
+        circle_marker_5695375678a28ad7dbd0718f08b3e117.bindPopup(popup_88b43f1d995d1bf32b0049e4208905ed)
+        ;
+
+        
+    
+    
+            var circle_marker_a273b16555ec97249b3cccf54e0b9184 = L.circleMarker(
+                [41.95388371140816, -87.76180696646938],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_2ccdc4335e36bd9414293649bb15cc95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07045836992a3f6b0672c55fac31dd3b = $(`<div id="html_07045836992a3f6b0672c55fac31dd3b" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 49<br><b>Peak Hour:</b> 21<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 40</div>`)[0];
+                popup_2ccdc4335e36bd9414293649bb15cc95.setContent(html_07045836992a3f6b0672c55fac31dd3b);
+            
+        
+
+        circle_marker_a273b16555ec97249b3cccf54e0b9184.bindPopup(popup_2ccdc4335e36bd9414293649bb15cc95)
+        ;
+
+        
+    
+    
+            var circle_marker_43448b2ca731c7d27f9e7d38e1a0a045 = L.circleMarker(
+                [41.88952506085107, -87.74948283559574],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_c322bcbd7b900573272ad8541be9db26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e55712f6fb5603c169596f6eab361ce7 = $(`<div id="html_e55712f6fb5603c169596f6eab361ce7" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> NARCOTICS<br><b>Crimes:</b> 47<br><b>Peak Hour:</b> 19<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 6</div>`)[0];
+                popup_c322bcbd7b900573272ad8541be9db26.setContent(html_e55712f6fb5603c169596f6eab361ce7);
+            
+        
+
+        circle_marker_43448b2ca731c7d27f9e7d38e1a0a045.bindPopup(popup_c322bcbd7b900573272ad8541be9db26)
+        ;
+
+        
+    
+    
+            var circle_marker_92605c8a0b265799c205fdab7b84920f = L.circleMarker(
+                [41.77752357717391, -87.61489446378259],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1235ffdbf63db2507818863a558bcee5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7496ac05fb469fd02d84d56e4ddd6c1b = $(`<div id="html_7496ac05fb469fd02d84d56e4ddd6c1b" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 46<br><b>Peak Hour:</b> 12<br><b>Peak Day:</b> 5<br><b>Peak Week:</b> 31</div>`)[0];
+                popup_1235ffdbf63db2507818863a558bcee5.setContent(html_7496ac05fb469fd02d84d56e4ddd6c1b);
+            
+        
+
+        circle_marker_92605c8a0b265799c205fdab7b84920f.bindPopup(popup_1235ffdbf63db2507818863a558bcee5)
+        ;
+
+        
+    
+    
+            var circle_marker_7b9b472dce0fdc79503dc670636bed2b = L.circleMarker(
+                [41.76490812817778, -87.64721160557777],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_3e95227ad410531e7f2f307da73c32c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecff28a36116354a72e700b6ccc79ba7 = $(`<div id="html_ecff28a36116354a72e700b6ccc79ba7" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 45<br><b>Peak Hour:</b> 21<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 52</div>`)[0];
+                popup_3e95227ad410531e7f2f307da73c32c9.setContent(html_ecff28a36116354a72e700b6ccc79ba7);
+            
+        
+
+        circle_marker_7b9b472dce0fdc79503dc670636bed2b.bindPopup(popup_3e95227ad410531e7f2f307da73c32c9)
+        ;
+
+        
+    
+    
+            var circle_marker_d8ca55bb03d5eedea8ced4b7d2fbe929 = L.circleMarker(
+                [41.90357522482927, -87.72444576317073],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_71accb6561c9f0aa04b3c6149e1b04fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bbfa2bd46c2323ca983998239aef35b = $(`<div id="html_7bbfa2bd46c2323ca983998239aef35b" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> NARCOTICS<br><b>Crimes:</b> 41<br><b>Peak Hour:</b> 19<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 7</div>`)[0];
+                popup_71accb6561c9f0aa04b3c6149e1b04fd.setContent(html_7bbfa2bd46c2323ca983998239aef35b);
+            
+        
+
+        circle_marker_d8ca55bb03d5eedea8ced4b7d2fbe929.bindPopup(popup_71accb6561c9f0aa04b3c6149e1b04fd)
+        ;
+
+        
+    
+    
+            var circle_marker_4cd3ba7fad501949379a93ad6f7ce37b = L.circleMarker(
+                [41.87955562570001, -87.678748382625],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_b5ad01f1b99e357814aa4092504725d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdcb2e23d8650ff6d3efaf181a97ea8a = $(`<div id="html_fdcb2e23d8650ff6d3efaf181a97ea8a" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 40<br><b>Peak Hour:</b> 10<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 8</div>`)[0];
+                popup_b5ad01f1b99e357814aa4092504725d8.setContent(html_fdcb2e23d8650ff6d3efaf181a97ea8a);
+            
+        
+
+        circle_marker_4cd3ba7fad501949379a93ad6f7ce37b.bindPopup(popup_b5ad01f1b99e357814aa4092504725d8)
+        ;
+
+        
+    
+    
+            var circle_marker_d6e2bced69b550b0dec837e4d9dd9997 = L.circleMarker(
+                [41.92286599402703, -87.75537117521621],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_7c3bc9aead7f3f0043a3d2ffdb0f07eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9664ca0a73eabe654ed26e7ddd2cadf5 = $(`<div id="html_9664ca0a73eabe654ed26e7ddd2cadf5" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 37<br><b>Peak Hour:</b> 8<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 5</div>`)[0];
+                popup_7c3bc9aead7f3f0043a3d2ffdb0f07eb.setContent(html_9664ca0a73eabe654ed26e7ddd2cadf5);
+            
+        
+
+        circle_marker_d6e2bced69b550b0dec837e4d9dd9997.bindPopup(popup_7c3bc9aead7f3f0043a3d2ffdb0f07eb)
+        ;
+
+        
+    
+    
+            var circle_marker_0615cd7dd56458d59fa08069a8eb27e5 = L.circleMarker(
+                [41.94014673335135, -87.66205840610812],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_90b0852ad77b423b75047a411ec8a2b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57f5317cbf3b300400b0f2c999c8df70 = $(`<div id="html_57f5317cbf3b300400b0f2c999c8df70" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 37<br><b>Peak Hour:</b> 2<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 33</div>`)[0];
+                popup_90b0852ad77b423b75047a411ec8a2b6.setContent(html_57f5317cbf3b300400b0f2c999c8df70);
+            
+        
+
+        circle_marker_0615cd7dd56458d59fa08069a8eb27e5.bindPopup(popup_90b0852ad77b423b75047a411ec8a2b6)
+        ;
+
+        
+    
+    
+            var circle_marker_dce8f43c9cb61d25e71a18f49dd03752 = L.circleMarker(
+                [41.903527102513515, -87.67165175586487],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1b7ec5cc7fecdced97b4d326222ee9eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10d63f1f294b585021182dba2cb0ee18 = $(`<div id="html_10d63f1f294b585021182dba2cb0ee18" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 37<br><b>Peak Hour:</b> 2<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 37</div>`)[0];
+                popup_1b7ec5cc7fecdced97b4d326222ee9eb.setContent(html_10d63f1f294b585021182dba2cb0ee18);
+            
+        
+
+        circle_marker_dce8f43c9cb61d25e71a18f49dd03752.bindPopup(popup_1b7ec5cc7fecdced97b4d326222ee9eb)
+        ;
+
+        
+    
+    
+            var circle_marker_1d226d0b2ad16c2b39ef6f0dedec03b4 = L.circleMarker(
+                [41.81967702583332, -87.62033924380556],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_5a111078b3c9b51c92c04c4fab682952 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a74a8dab023ec17a6e66ff27bce42d3d = $(`<div id="html_a74a8dab023ec17a6e66ff27bce42d3d" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 36<br><b>Peak Hour:</b> 1<br><b>Peak Day:</b> 6<br><b>Peak Week:</b> 46</div>`)[0];
+                popup_5a111078b3c9b51c92c04c4fab682952.setContent(html_a74a8dab023ec17a6e66ff27bce42d3d);
+            
+        
+
+        circle_marker_1d226d0b2ad16c2b39ef6f0dedec03b4.bindPopup(popup_5a111078b3c9b51c92c04c4fab682952)
+        ;
+
+        
+    
+    
+            var circle_marker_a23247b4480a5021c74840d1cffedde1 = L.circleMarker(
+                [41.724978705085704, -87.55132464548572],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_dc563fe360ed4a59638f51d680c916de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_600f82fd9eac1671da0a493c6a639d43 = $(`<div id="html_600f82fd9eac1671da0a493c6a639d43" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> CRIMINAL DAMAGE<br><b>Crimes:</b> 35<br><b>Peak Hour:</b> 21<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 41</div>`)[0];
+                popup_dc563fe360ed4a59638f51d680c916de.setContent(html_600f82fd9eac1671da0a493c6a639d43);
+            
+        
+
+        circle_marker_a23247b4480a5021c74840d1cffedde1.bindPopup(popup_dc563fe360ed4a59638f51d680c916de)
+        ;
+
+        
+    
+    
+            var circle_marker_c81d71416db1d5c8f68a99ff07e49a2f = L.circleMarker(
+                [41.7687251198, -87.66956104448572],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_e93a684784730d313819a53c6bef5b38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3f25542cfb692b0b293f8266e0a7a3f = $(`<div id="html_c3f25542cfb692b0b293f8266e0a7a3f" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> CRIMINAL DAMAGE<br><b>Crimes:</b> 35<br><b>Peak Hour:</b> 13<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 32</div>`)[0];
+                popup_e93a684784730d313819a53c6bef5b38.setContent(html_c3f25542cfb692b0b293f8266e0a7a3f);
+            
+        
+
+        circle_marker_c81d71416db1d5c8f68a99ff07e49a2f.bindPopup(popup_e93a684784730d313819a53c6bef5b38)
+        ;
+
+        
+    
+    
+            var circle_marker_09bd0b52b398250647fa93cbeb18a494 = L.circleMarker(
+                [41.93863686776471, -87.72093960379412],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_d5e14da8a37df9fb23675d32c23085d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3856f82d91d64a3948c0a96b0219e48d = $(`<div id="html_3856f82d91d64a3948c0a96b0219e48d" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 34<br><b>Peak Hour:</b> 9<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 37</div>`)[0];
+                popup_d5e14da8a37df9fb23675d32c23085d8.setContent(html_3856f82d91d64a3948c0a96b0219e48d);
+            
+        
+
+        circle_marker_09bd0b52b398250647fa93cbeb18a494.bindPopup(popup_d5e14da8a37df9fb23675d32c23085d8)
+        ;
+
+        
+    
+    
+            var circle_marker_b4dcf7521e438391948b026598c64184 = L.circleMarker(
+                [41.801216691294115, -87.71591417382353],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1f3df30144337617c94d696dd95e61b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40acad6ae9e678d8c361e481b5b4a249 = $(`<div id="html_40acad6ae9e678d8c361e481b5b4a249" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 34<br><b>Peak Hour:</b> 9<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 10</div>`)[0];
+                popup_1f3df30144337617c94d696dd95e61b2.setContent(html_40acad6ae9e678d8c361e481b5b4a249);
+            
+        
+
+        circle_marker_b4dcf7521e438391948b026598c64184.bindPopup(popup_1f3df30144337617c94d696dd95e61b2)
+        ;
+
+        
+    
+    
+            var circle_marker_115883e581350690d858af8e8a54f5b1 = L.circleMarker(
+                [41.87868419360606, -87.65095444339394],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_cc184e973ee1407956fd4e860c900bf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c4f82409e2929a9a0ea9eab5df6e774 = $(`<div id="html_5c4f82409e2929a9a0ea9eab5df6e774" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 33<br><b>Peak Hour:</b> 2<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 6</div>`)[0];
+                popup_cc184e973ee1407956fd4e860c900bf8.setContent(html_5c4f82409e2929a9a0ea9eab5df6e774);
+            
+        
+
+        circle_marker_115883e581350690d858af8e8a54f5b1.bindPopup(popup_cc184e973ee1407956fd4e860c900bf8)
+        ;
+
+        
+    
+    
+            var circle_marker_c622c6e0bf100515cb307fb75b522284 = L.circleMarker(
+                [41.84129297424242, -87.70169532536363],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_d04c6d2fc8b4f86cac3168d7874f8d1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c255ea50ea23f518cd1044770470fed4 = $(`<div id="html_c255ea50ea23f518cd1044770470fed4" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 33<br><b>Peak Hour:</b> 20<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 2</div>`)[0];
+                popup_d04c6d2fc8b4f86cac3168d7874f8d1c.setContent(html_c255ea50ea23f518cd1044770470fed4);
+            
+        
+
+        circle_marker_c622c6e0bf100515cb307fb75b522284.bindPopup(popup_d04c6d2fc8b4f86cac3168d7874f8d1c)
+        ;
+
+        
+    
+    
+            var circle_marker_8fa1b49427e183a8dcd7a41f42206d12 = L.circleMarker(
+                [41.958055170090915, -87.69751846436364],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_9cc45a502730e19fd923ff6bdb4d7189 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d6108064d0e9cbca344cd5150548501 = $(`<div id="html_8d6108064d0e9cbca344cd5150548501" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 33<br><b>Peak Hour:</b> 17<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 50</div>`)[0];
+                popup_9cc45a502730e19fd923ff6bdb4d7189.setContent(html_8d6108064d0e9cbca344cd5150548501);
+            
+        
+
+        circle_marker_8fa1b49427e183a8dcd7a41f42206d12.bindPopup(popup_9cc45a502730e19fd923ff6bdb4d7189)
+        ;
+
+        
+    
+    
+            var circle_marker_cbebbc520d12fb91603676f5038cc0da = L.circleMarker(
+                [41.88315683834375, -87.76843694003125],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1c9c58f2bab138e1a895a25e96137d8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_671dcda1dcdd8fba078757e85c03c651 = $(`<div id="html_671dcda1dcdd8fba078757e85c03c651" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 32<br><b>Peak Hour:</b> 20<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 9</div>`)[0];
+                popup_1c9c58f2bab138e1a895a25e96137d8a.setContent(html_671dcda1dcdd8fba078757e85c03c651);
+            
+        
+
+        circle_marker_cbebbc520d12fb91603676f5038cc0da.bindPopup(popup_1c9c58f2bab138e1a895a25e96137d8a)
+        ;
+
+        
+    
+    
+            var circle_marker_99821e6c2508cca02c967d4ea9a89551 = L.circleMarker(
+                [41.852404425593754, -87.67402967025001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1576bbd35a602d95e56e1ef82c553e20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43bac3e5a5de6ce6ee4c62adff71f15b = $(`<div id="html_43bac3e5a5de6ce6ee4c62adff71f15b" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 32<br><b>Peak Hour:</b> 11<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 44</div>`)[0];
+                popup_1576bbd35a602d95e56e1ef82c553e20.setContent(html_43bac3e5a5de6ce6ee4c62adff71f15b);
+            
+        
+
+        circle_marker_99821e6c2508cca02c967d4ea9a89551.bindPopup(popup_1576bbd35a602d95e56e1ef82c553e20)
+        ;
+
+        
+    
+    
+            var circle_marker_89beb37cd4ce6074b84ef346534997c3 = L.circleMarker(
+                [42.014345484656246, -87.679010339625],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_827dc61ca9196fb5d82224edd9a5c653 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7358b2e6bca476aa43338f745b85251 = $(`<div id="html_b7358b2e6bca476aa43338f745b85251" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 32<br><b>Peak Hour:</b> 14<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 12</div>`)[0];
+                popup_827dc61ca9196fb5d82224edd9a5c653.setContent(html_b7358b2e6bca476aa43338f745b85251);
+            
+        
+
+        circle_marker_89beb37cd4ce6074b84ef346534997c3.bindPopup(popup_827dc61ca9196fb5d82224edd9a5c653)
+        ;
+
+        
+    
+    
+            var circle_marker_9707143c6a9bb3fc1a0d3e009de4dbf8 = L.circleMarker(
+                [41.71377015425, -87.63098746603124],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_8888f5e77d3f2d23f4424c8ac0dad099 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c75ebec25406a32fab7036a16a15a554 = $(`<div id="html_c75ebec25406a32fab7036a16a15a554" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 32<br><b>Peak Hour:</b> 0<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 47</div>`)[0];
+                popup_8888f5e77d3f2d23f4424c8ac0dad099.setContent(html_c75ebec25406a32fab7036a16a15a554);
+            
+        
+
+        circle_marker_9707143c6a9bb3fc1a0d3e009de4dbf8.bindPopup(popup_8888f5e77d3f2d23f4424c8ac0dad099)
+        ;
+
+        
+    
+    
+            var circle_marker_5fbf04b0a4b061d6119ec90b6a47904b = L.circleMarker(
+                [41.67743956087096, -87.63215451396776],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_fa4afb794955b37023d1fb78c8bb140e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3652041f56dcaeacaa1c2f13ad08d4dc = $(`<div id="html_3652041f56dcaeacaa1c2f13ad08d4dc" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 31<br><b>Peak Hour:</b> 3<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 8</div>`)[0];
+                popup_fa4afb794955b37023d1fb78c8bb140e.setContent(html_3652041f56dcaeacaa1c2f13ad08d4dc);
+            
+        
+
+        circle_marker_5fbf04b0a4b061d6119ec90b6a47904b.bindPopup(popup_fa4afb794955b37023d1fb78c8bb140e)
+        ;
+
+        
+    
+    
+            var circle_marker_d2acbfc4c77abda4c5f4eba7efa77feb = L.circleMarker(
+                [41.81236654500001, -87.64889493663334],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_d2a289a703c46887cd817e3ba0e99801 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbb08eeb4379b27058591bd4822d88f5 = $(`<div id="html_fbb08eeb4379b27058591bd4822d88f5" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 30<br><b>Peak Hour:</b> 22<br><b>Peak Day:</b> 3<br><b>Peak Week:</b> 38</div>`)[0];
+                popup_d2a289a703c46887cd817e3ba0e99801.setContent(html_fbb08eeb4379b27058591bd4822d88f5);
+            
+        
+
+        circle_marker_d2acbfc4c77abda4c5f4eba7efa77feb.bindPopup(popup_d2a289a703c46887cd817e3ba0e99801)
+        ;
+
+        
+    
+    
+            var circle_marker_a68202fd171ee2bd83044fc5bd271476 = L.circleMarker(
+                [41.84505901582758, -87.63506986586206],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_ff7a5412255bc9a1d50752ca1e396c04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce4622df4c3778ba11748fb42377694a = $(`<div id="html_ce4622df4c3778ba11748fb42377694a" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 29<br><b>Peak Hour:</b> 18<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 35</div>`)[0];
+                popup_ff7a5412255bc9a1d50752ca1e396c04.setContent(html_ce4622df4c3778ba11748fb42377694a);
+            
+        
+
+        circle_marker_a68202fd171ee2bd83044fc5bd271476.bindPopup(popup_ff7a5412255bc9a1d50752ca1e396c04)
+        ;
+
+        
+    
+    
+            var circle_marker_7b1509b6e02b186f1e3e085ddcd6ffba = L.circleMarker(
+                [41.90370506496552, -87.64173788979309],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_3e67b4f0609d150ff861d9cbb04bfb4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f03cd7d9e7323ddacb8fc5312f0f508 = $(`<div id="html_0f03cd7d9e7323ddacb8fc5312f0f508" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 29<br><b>Peak Hour:</b> 15<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 1</div>`)[0];
+                popup_3e67b4f0609d150ff861d9cbb04bfb4c.setContent(html_0f03cd7d9e7323ddacb8fc5312f0f508);
+            
+        
+
+        circle_marker_7b1509b6e02b186f1e3e085ddcd6ffba.bindPopup(popup_3e67b4f0609d150ff861d9cbb04bfb4c)
+        ;
+
+        
+    
+    
+            var circle_marker_77e26ac46a5f08a6e5f1138dadf17378 = L.circleMarker(
+                [41.71180209055172, -87.60383366362069],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_1e94289829bd6d48913d087b27758289 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f89d249889125e23cc5ff3334eff1902 = $(`<div id="html_f89d249889125e23cc5ff3334eff1902" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 29<br><b>Peak Hour:</b> 9<br><b>Peak Day:</b> 5<br><b>Peak Week:</b> 46</div>`)[0];
+                popup_1e94289829bd6d48913d087b27758289.setContent(html_f89d249889125e23cc5ff3334eff1902);
+            
+        
+
+        circle_marker_77e26ac46a5f08a6e5f1138dadf17378.bindPopup(popup_1e94289829bd6d48913d087b27758289)
+        ;
+
+        
+    
+    
+            var circle_marker_18f2f137bf799bd53b2b571c342cfd27 = L.circleMarker(
+                [41.91812521540741, -87.70104865255556],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_79eee4506ca2af2d8784c691bf1d5058 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bd439eea46bba41423508cc81cff9e9 = $(`<div id="html_2bd439eea46bba41423508cc81cff9e9" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 27<br><b>Peak Hour:</b> 15<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 9</div>`)[0];
+                popup_79eee4506ca2af2d8784c691bf1d5058.setContent(html_2bd439eea46bba41423508cc81cff9e9);
+            
+        
+
+        circle_marker_18f2f137bf799bd53b2b571c342cfd27.bindPopup(popup_79eee4506ca2af2d8784c691bf1d5058)
+        ;
+
+        
+    
+    
+            var circle_marker_7b4d2150c372f7386570c66c52c2edb9 = L.circleMarker(
+                [41.92733294556521, -87.64523270486957],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_79b5e1683ada439d0d06979f1bf74357 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4750f171d87e4f502bf5ed6f2794259f = $(`<div id="html_4750f171d87e4f502bf5ed6f2794259f" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 23<br><b>Peak Hour:</b> 15<br><b>Peak Day:</b> 4<br><b>Peak Week:</b> 39</div>`)[0];
+                popup_79b5e1683ada439d0d06979f1bf74357.setContent(html_4750f171d87e4f502bf5ed6f2794259f);
+            
+        
+
+        circle_marker_7b4d2150c372f7386570c66c52c2edb9.bindPopup(popup_79b5e1683ada439d0d06979f1bf74357)
+        ;
+
+        
+    
+    
+            var circle_marker_f3ed92eccd9582ed0cb16ba662c848af = L.circleMarker(
+                [41.696301339449995, -87.6748754567],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_61046a3ca6c8087bacb6020a18a99ced = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2aaaaca0719452d2175cc2818a9f263 = $(`<div id="html_b2aaaaca0719452d2175cc2818a9f263" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> CRIMINAL DAMAGE<br><b>Crimes:</b> 20<br><b>Peak Hour:</b> 9<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 32</div>`)[0];
+                popup_61046a3ca6c8087bacb6020a18a99ced.setContent(html_b2aaaaca0719452d2175cc2818a9f263);
+            
+        
+
+        circle_marker_f3ed92eccd9582ed0cb16ba662c848af.bindPopup(popup_61046a3ca6c8087bacb6020a18a99ced)
+        ;
+
+        
+    
+    
+            var circle_marker_d353c09546c55309637f3f88757081e1 = L.circleMarker(
+                [41.938794992050006, -87.80748530024998],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_8f0c066e1965aa964e55f5597c8f9507 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a37e6575c9256e2134fe2b0384b5440 = $(`<div id="html_0a37e6575c9256e2134fe2b0384b5440" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 20<br><b>Peak Hour:</b> 16<br><b>Peak Day:</b> 6<br><b>Peak Week:</b> 12</div>`)[0];
+                popup_8f0c066e1965aa964e55f5597c8f9507.setContent(html_0a37e6575c9256e2134fe2b0384b5440);
+            
+        
+
+        circle_marker_d353c09546c55309637f3f88757081e1.bindPopup(popup_8f0c066e1965aa964e55f5597c8f9507)
+        ;
+
+        
+    
+    
+            var circle_marker_7252922c6a2eae44e0a24018983f1801 = L.circleMarker(
+                [41.78683619952632, -87.7746989795263],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_64ed5d0f1c7e9c78c154df6214d77ace = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6394b0d22882d83b5c6537f6760b1fb = $(`<div id="html_c6394b0d22882d83b5c6537f6760b1fb" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 19<br><b>Peak Hour:</b> 0<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 35</div>`)[0];
+                popup_64ed5d0f1c7e9c78c154df6214d77ace.setContent(html_c6394b0d22882d83b5c6537f6760b1fb);
+            
+        
+
+        circle_marker_7252922c6a2eae44e0a24018983f1801.bindPopup(popup_64ed5d0f1c7e9c78c154df6214d77ace)
+        ;
+
+        
+    
+    
+            var circle_marker_4c15bac8d6eedec41419e1e8e4eb1d39 = L.circleMarker(
+                [41.974246215166666, -87.724619131],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_5036a904e149f6fbde6ab5e231d50d03 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6269446c9030038525fb3ffee130520f = $(`<div id="html_6269446c9030038525fb3ffee130520f" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 18<br><b>Peak Hour:</b> 23<br><b>Peak Day:</b> 6<br><b>Peak Week:</b> 36</div>`)[0];
+                popup_5036a904e149f6fbde6ab5e231d50d03.setContent(html_6269446c9030038525fb3ffee130520f);
+            
+        
+
+        circle_marker_4c15bac8d6eedec41419e1e8e4eb1d39.bindPopup(popup_5036a904e149f6fbde6ab5e231d50d03)
+        ;
+
+        
+    
+    
+            var circle_marker_03f6868897d3f05d7e7ba073ad364804 = L.circleMarker(
+                [41.969435727749996, -87.66621459531251],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_77542d9d7390b0840325fcf6be9a4d0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3023f73a54e1be62d7375409a7d9a31 = $(`<div id="html_a3023f73a54e1be62d7375409a7d9a31" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 16<br><b>Peak Hour:</b> 20<br><b>Peak Day:</b> 5<br><b>Peak Week:</b> 39</div>`)[0];
+                popup_77542d9d7390b0840325fcf6be9a4d0e.setContent(html_a3023f73a54e1be62d7375409a7d9a31);
+            
+        
+
+        circle_marker_03f6868897d3f05d7e7ba073ad364804.bindPopup(popup_77542d9d7390b0840325fcf6be9a4d0e)
+        ;
+
+        
+    
+    
+            var circle_marker_e75360ef4958ddb815234fec41c225ba = L.circleMarker(
+                [41.983368462533335, -87.811571143],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_ed35e69f5e007b28f6944cb0aea813ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a95b0d2586969737e3f553f2c768239 = $(`<div id="html_0a95b0d2586969737e3f553f2c768239" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> CRIMINAL DAMAGE<br><b>Crimes:</b> 15<br><b>Peak Hour:</b> 1<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 2</div>`)[0];
+                popup_ed35e69f5e007b28f6944cb0aea813ac.setContent(html_0a95b0d2586969737e3f553f2c768239);
+            
+        
+
+        circle_marker_e75360ef4958ddb815234fec41c225ba.bindPopup(popup_ed35e69f5e007b28f6944cb0aea813ac)
+        ;
+
+        
+    
+    
+            var circle_marker_72260724b1c78c3f980c4003998bc9f5 = L.circleMarker(
+                [41.74639188326667, -87.73196684693333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_3d1a3613c632e54f0ea14923cf2cdba5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be1d59961d4a3d2fae18b1afc5d56c53 = $(`<div id="html_be1d59961d4a3d2fae18b1afc5d56c53" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 15<br><b>Peak Hour:</b> 14<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 11</div>`)[0];
+                popup_3d1a3613c632e54f0ea14923cf2cdba5.setContent(html_be1d59961d4a3d2fae18b1afc5d56c53);
+            
+        
+
+        circle_marker_72260724b1c78c3f980c4003998bc9f5.bindPopup(popup_3d1a3613c632e54f0ea14923cf2cdba5)
+        ;
+
+        
+    
+    
+            var circle_marker_26556e936385c713520d8bdc48b2cb4c = L.circleMarker(
+                [41.97655041114287, -87.90164534057143],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_00ad615163d929661095a718f6c9cfe5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85706e41a09d8edd734fdd92f0ebb61f = $(`<div id="html_85706e41a09d8edd734fdd92f0ebb61f" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> OTHER OFFENSE<br><b>Crimes:</b> 14<br><b>Peak Hour:</b> 4<br><b>Peak Day:</b> 2<br><b>Peak Week:</b> 29</div>`)[0];
+                popup_00ad615163d929661095a718f6c9cfe5.setContent(html_85706e41a09d8edd734fdd92f0ebb61f);
+            
+        
+
+        circle_marker_26556e936385c713520d8bdc48b2cb4c.bindPopup(popup_00ad615163d929661095a718f6c9cfe5)
+        ;
+
+        
+    
+    
+            var circle_marker_69a1964042bbad78f46c283664665237 = L.circleMarker(
+                [41.80005195436364, -87.58972598118181],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_833c416fd14c5bede17ed786f0a6f376 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_727ed5e62a7c67efdc6ad4745a310cb9 = $(`<div id="html_727ed5e62a7c67efdc6ad4745a310cb9" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> THEFT<br><b>Crimes:</b> 11<br><b>Peak Hour:</b> 17<br><b>Peak Day:</b> 1<br><b>Peak Week:</b> 4</div>`)[0];
+                popup_833c416fd14c5bede17ed786f0a6f376.setContent(html_727ed5e62a7c67efdc6ad4745a310cb9);
+            
+        
+
+        circle_marker_69a1964042bbad78f46c283664665237.bindPopup(popup_833c416fd14c5bede17ed786f0a6f376)
+        ;
+
+        
+    
+    
+            var circle_marker_12f2bb211fcbab56c5b1db41959dd4cc = L.circleMarker(
+                [41.657359524777775, -87.59548181255556],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_68ce1c3529766984d622c40f500d2e0d);
+        
+    
+        var popup_f9ef1d3f893a07c54e46a80bf20a5c40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cf0114511de4b798c8bfd883edcd94c = $(`<div id="html_6cf0114511de4b798c8bfd883edcd94c" style="width: 100.0%; height: 100.0%;"><b>Top Crime:</b> BATTERY<br><b>Crimes:</b> 9<br><b>Peak Hour:</b> 12<br><b>Peak Day:</b> 0<br><b>Peak Week:</b> 50</div>`)[0];
+                popup_f9ef1d3f893a07c54e46a80bf20a5c40.setContent(html_6cf0114511de4b798c8bfd883edcd94c);
+            
+        
+
+        circle_marker_12f2bb211fcbab56c5b1db41959dd4cc.bindPopup(popup_f9ef1d3f893a07c54e46a80bf20a5c40)
+        ;
+
+        
+    
+</script>
+</html>

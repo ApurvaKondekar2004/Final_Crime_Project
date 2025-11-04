@@ -1,0 +1,9 @@
+flask 
+sqlalchemy 
+pandas 
+folium 
+flask-login 
+scikit-learn 
+matplotlib 
+werkzeug
+numpy

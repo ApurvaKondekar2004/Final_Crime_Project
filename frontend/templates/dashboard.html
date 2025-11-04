@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<h2>Welcome, {{ role }}</h2>
+
+{% if role == 'Admin' %}
+<div class="card">
+    <h3>Admin Options</h3>
+    <a href="{{ url_for('upload') }}">Upload Crime CSV</a><br>
+    <a href="{{ url_for('add_crime') }}">Add New Crime Record</a><br>
+</div>
+{% elif role == 'Analyst' %}
+<div class="card">
+    <h3>Analyst Options</h3>
+    <a href="{{ url_for('add_crime') }}">Add New Crime Record</a><br>
+</div>
+{% endif %}
+
+<div class="card">
+    <h3>Explore Data</h3>
+    <a href="{{ url_for('map_view') }}">View Crime Map</a><br>
+    <a href="{{ url_for('report_view') }}">View Reports</a><br>
+    <a href="{{ url_for('predict_view') }}">Predict Future Crime Hotspots</a><br>
+</div>
+{% endblock %}

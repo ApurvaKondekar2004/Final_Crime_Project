@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crime Map Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f8f9fa;
+        }
+        .filter-panel {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+        iframe {
+            width: 100%;
+            height: 80vh;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="container-fluid p-4">
+    <h2 class="text-center mb-3">🌍 Crime Map Visualization</h2>
+
+    <form class="filter-panel" method="get" action="/map">
+        <div class="row g-3">
+            <div class="col-md-3">
+                <label class="form-label">City</label>
+                <input type="text" name="city" value="{{ filters.city or '' }}" class="form-control" placeholder="e.g. Pune">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">Crime Type</label>
+                <input type="text" name="crime_type" value="{{ filters.crime_type or '' }}" class="form-control" placeholder="e.g. THEFT">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label">Year</label>
+                <input type="number" name="year" value="{{ filters.year or '' }}" class="form-control" placeholder="e.g. 2025">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label">Time Range (HH-HH)</label>
+                <input type="text" name="time_range" value="{{ filters.time_range or '' }}" class="form-control" placeholder="e.g. 6-18">
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button class="btn btn-primary w-100" type="submit">🔍 Apply Filters</button>
+            </div>
+        </div>
+    </form>
+
+    <iframe src="{{ url_for('static', filename='map.html') }}"></iframe>
+</div>
+</body>
+</html>

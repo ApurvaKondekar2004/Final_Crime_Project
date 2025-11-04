@@ -1,0 +1,102 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# Virtual Environment
+venv/
+.env/
+env/
+.venv/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Byte-compiled
+*.py[cod]
+
+# MyPy / PyTest / Coverage
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Data Files (Sensitive / Large)
+# ==========================
+/data/**
+!data/sample_data.csv     # allow only sample data
+
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# ==========================
+# Database (DO NOT PUSH TO GITHUB)
+# ==========================
+*.db
+*.sqlite
+*.sqlite3
+crime_data.db
+instance/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# Environment & Credentials
+# ==========================
+*.env
+*.ini
+*.cfg
+*.toml
+
+# ==========================
+# Streamlit & Flask
+# ==========================
+.streamlit/secrets.toml
+uploads/
+cache/
+__pycache__/
+
+# ==========================
+# Build / Distribution
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# IDE Files
+# ==========================
+.idea/
+*.iml
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
+
+# ==========================
+# HTML Generated Files
+# ==========================
+map.html
+reports/generated_reports/
